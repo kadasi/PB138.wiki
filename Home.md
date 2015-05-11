@@ -30,3 +30,4 @@ Rozdelenie: <br>
 
 Navrh aplikacie:
 
+![Use-case diagram](http://i.imgur.com/6p681fu.jpg)
