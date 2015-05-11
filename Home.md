@@ -22,8 +22,8 @@ Nahlížet jednotlivé artefakty s jejich metadaty
 Bude zde vidět seznam verzí artefaktu
 Bude možné vyhledávat jednotlivé artefakty podle metadat
 
-Rozdelenie: 
+Rozdelenie: <br>
 **Jakub Kadaši** - WAR archivy <br>
-**Bc. Roman Koníček** - Webová aplikace<br>
+**Bc. Roman Koníček** - Webová aplikace (vedúci týmu)<br>
 **Peter Kováč** - WSDL dokumenty<br>
 **Peter Lipčák** - XSD schémata<br>
