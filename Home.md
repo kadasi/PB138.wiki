@@ -23,7 +23,7 @@ Bude zde vidět seznam verzí artefaktu
 Bude možné vyhledávat jednotlivé artefakty podle metadat
 
 Rozdelenie: 
-**Jakub Kadaši** - WAR archivy
-**Bc. Roman Koníček** - Webová aplikace
-**Peter Kováč** - WSDL dokumenty
-**Peter Lipčák** - XSD schémata
+**Jakub Kadaši** - WAR archivy <br>
+**Bc. Roman Koníček** - Webová aplikace<br>
+**Peter Kováč** - WSDL dokumenty<br>
+**Peter Lipčák** - XSD schémata<br>
