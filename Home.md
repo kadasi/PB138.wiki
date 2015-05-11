@@ -20,8 +20,13 @@ Webové rozhraní nadále umožní:
 
 Nahlížet jednotlivé artefakty s jejich metadaty
 Bude zde vidět seznam verzí artefaktu
-Bude možné vyhledávat jednotlivé artefakty podle metadat
+Bude možné vyhledávat jednotlivé artefakty podle metadat<br><br>
 
+Strucny popis prace s metadatami:<br>
+1) pomocou DOMu vyextrahovt tie metadata z WSDL, tak ze budu tiez ulozene v samostatnom xml (aj artefakt aj metadata budu ulozene v databaze)<br>
+2) podla predmetovej stranky: (Kdykoli je v projektu použit XML formát, musí k němu být vytvořeno (a dostupné) DTD, Relax NG nebo XML Schema) spravit schemu na validaciu WSDL<br>
+3) vyhladavanie bude fungovat na stranke tak, ze xQuery bude hladat vhodne subory pozeranim sa do metadatovych xml<br>
+4) spravit xslt na prevod do xhtml (zobrazenie metadat na stranke)<br><br>
 Rozdelenie: <br>
 **Jakub Kadaši** - WAR archivy <br>
 **Bc. Roman Koníček** - Webová aplikace (vedúci týmu)<br>
@@ -33,8 +38,4 @@ Navrh aplikacie:
 ![Use-case diagram](http://i.imgur.com/6p681fu.jpg)
 ![Entity](http://i.imgur.com/mb7RU5r.jpg)
 
-Strucny popis prace s metadatami:
-1) pomocou DOMu vyextrahovt tie metadata z WSDL, tak ze budu tiez ulozene v samostatnom xml (aj artefakt aj metadata budu ulozene v databaze)
-2) podla predmetovej stranky: (Kdykoli je v projektu použit XML formát, musí k němu být vytvořeno (a dostupné) DTD, Relax NG nebo XML Schema) spravit schemu na validaciu WSDL
-3) vyhladavanie bude fungovat na stranke tak, ze xQuery bude hladat vhodne subory pozeranim sa do metadatovych xml
-4) spravit xslt na prevod do xhtml (zobrazenie metadat na stranke)
+
