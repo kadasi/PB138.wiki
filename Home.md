@@ -27,3 +27,6 @@ Rozdelenie: <br>
 **Bc. Roman Koníček** - Webová aplikace (vedúci týmu)<br>
 **Peter Kováč** - WSDL dokumenty<br>
 **Peter Lipčák** - XSD schémata<br>
+
+Navrh aplikacie:
+
