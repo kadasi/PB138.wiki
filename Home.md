@@ -32,3 +32,9 @@ Navrh aplikacie:
 
 ![Use-case diagram](http://i.imgur.com/6p681fu.jpg)
 ![Entity](http://i.imgur.com/mb7RU5r.jpg)
+
+Strucny popis prace s metadatami:
+1) pomocou DOMu vyextrahovt tie metadata z WSDL, tak ze budu tiez ulozene v samostatnom xml (aj artefakt aj metadata budu ulozene v databaze)
+2) podla predmetovej stranky: (Kdykoli je v projektu použit XML formát, musí k němu být vytvořeno (a dostupné) DTD, Relax NG nebo XML Schema) spravit schemu na validaciu WSDL
+3) vyhladavanie bude fungovat na stranke tak, ze xQuery bude hladat vhodne subory pozeranim sa do metadatovych xml
+4) spravit xslt na prevod do xhtml (zobrazenie metadat na stranke)
