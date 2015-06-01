@@ -25,9 +25,8 @@ Bude možné vyhledávat jednotlivé artefakty podle metadat<br><br>
 
 **_Rozdelenie:_** <br>
 **Jakub Kadaši** - XSD schemata, WSDL dokumenty <br>
-**Bc. Roman Koníček** - vypadol z tymu<br>
-**Peter Kováč** - web. aplikacia, praca s databazou, WAR archivy<br>
-**Peter Lipčák** - web. aplikacia, praca s databazou, WAR archivy<br><br>
+**Peter Kováč, Peter Lipčák** - web. aplikacia, praca s databazou, WAR archivy<br>
+**Bc. Roman Koníček** - vypadol z tymu<br><br>
 
 _**Strucny popis prace s metadatami:**_<br>
 1) pomocou DOMu vyextrahovt tie metadata z WSDL, tak ze budu tiez ulozene v samostatnom xml (aj artefakt aj metadata budu ulozene v databaze)<br>
