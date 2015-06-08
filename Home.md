@@ -36,7 +36,7 @@ _**Navrh aplikacie:**_
 
 **Inštalácia a spustenie:**<br>
 
-1. Stiahnuť zdrojový kód - read-only checkout aktuálnej verzie<br>
+1. Stiahnuť zdrojový kód - checkout aktuálnej verzie<br>
 1. Treba mať stiahnutý server Apache Tomcat<br>
 1. Clean and Build Project<br>
 1. Spustiť InitializeDTB.java<br>
