@@ -31,6 +31,6 @@ Roman Koníček - vypadol z tymu<br><br>
 
 _**Navrh aplikacie:**_
 
-![Use-case diagram](https://github.com/kadasi/PB138/blob/master/Web_repo_Functionality.jpg)
-![Entity](https://github.com/kadasi/PB138/blob/master/Web_repo_interfaces.jpg)
+![Use-case diagram](https://github.com/kadasi/PB138/blob/master/Documentation/Web_repo_Functionality.jpg)
+![Entity](https://github.com/kadasi/PB138/blob/master/Documentation/Web_repo_interfaces.jpg)
 
