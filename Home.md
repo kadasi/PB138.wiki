@@ -29,11 +29,6 @@ Bude možné vyhledávat jednotlivé artefakty podle metadat<br><br>
 **Peter Lipčák** - actionbeans, jsp pages<br>
 Roman Koníček - vypadol z tymu<br><br>
 
-_**Strucny popis prace s metadatami:**_<br>
-1) pomocou DOMu vyextrahovat metadata z xml dokumentu (web.xml, wsdl, xsd), tak ze budu ulozene v samostatnom xml (aj artefakt aj metadata budu ulozene v databaze)<br>
-2) vyhladavanie bude fungovat na stranke tak, ze xQuery bude hladat vhodne subory pozeranim sa do metadatovych xml<br>
-3) spravit xslt na prevod do xhtml (zobrazenie metadat na stranke)<br><br>
-
 _**Navrh aplikacie:**_
 
 ![Use-case diagram](https://github.com/kadasi/PB138/blob/master/Web_repo_Functionality.jpg)
