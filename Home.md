@@ -32,5 +32,12 @@ Roman Koníček - vypadol z tymu<br><br>
 _**Navrh aplikacie:**_
 
 ![Use-case diagram](https://github.com/kadasi/PB138/blob/master/Documentation/Web_repo_Functionality.jpg)
-![Entity](https://github.com/kadasi/PB138/blob/master/Documentation/Web_repo_interfaces.jpg)
+![Entity](https://github.com/kadasi/PB138/blob/master/Documentation/Web_repo_interfaces.jpg)<br><br>
 
+**Inštalácia a spustenie:**<br>
+
+Stiahnuť zdrojový kód - read-only checkout aktuálnej verzie<br>
+Treba mať stiahnutý server Apache Tomcat<br>
+Clean and Build Project<br>
+Spustiť InitializeDTB.java<br>
+Run Project
