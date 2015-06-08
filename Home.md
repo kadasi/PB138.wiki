@@ -24,8 +24,8 @@ Bude možné vyhledávat jednotlivé artefakty podle metadat<br><br>
 
 
 **_Rozdelenie:_** <br>
-**Jakub Kadaši** - parsovanie metadat z dokumentov <br>
-**Peter Kováč** - managers, praca s databazou
+**Jakub Kadaši** - parsovanie metadat z dokumentov<br>
+**Peter Kováč** - managers, praca s databazou<br>
 **Peter Lipčák** - actionbeans, jsp pages<br>
 Roman Koníček - vypadol z tymu<br><br>
 
